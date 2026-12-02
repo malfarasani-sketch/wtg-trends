@@ -1,0 +1,323 @@
+{
+  "schema": 1,
+  "edition": "2026-W49",
+  "updated": "2026-12-02",
+  "validFrom": "2026-12-02",
+  "validTo": "2026-12-08",
+  "nextUpdate": "2026-12-09",
+  "disclaimer": "المواعيد والأسعار من مصادرها وقد تتغير — تأكد من صفحة الحجز قبل لا تروح.",
+  "cities": {
+    "riyadh": {
+      "notices": [
+        {
+          "text": "ساوندستورم 2026 (3–4 ديسمبر) ما راح يُقام هالسنة — أعلن المنظمون إيقافه.",
+          "source": { "name": "DJ Mag", "url": "https://djmag.com/news/soundstorm-festival-cancels-2026-edition" }
+        }
+      ],
+      "items": [
+        {
+          "id": "ruh-wonder-garden-26",
+          "kind": "place",
+          "cat": "attraction",
+          "name": "وندر جاردن",
+          "nameEn": "Wonder Garden",
+          "district": "حطين",
+          "venue": "بوليفارد سيتي",
+          "lat": 24.7686, "lng": 46.601, "approx": true,
+          "query": "Wonder Garden Boulevard City Riyadh",
+          "reason": "رجعت في بوليفارد سيتي بأربع تجارب: حديقة الزهور والشارع والليل وغابة الغموض، ومستمرة لين 5 يناير.",
+          "tags": ["عائلي", "موسم الرياض"],
+          "source": { "name": "سبق", "url": "https://sabq.org/article/MXo3hgL" }
+        },
+        {
+          "id": "ruh-riyadh-zoo-26",
+          "kind": "place",
+          "cat": "attraction",
+          "name": "حديقة حيوانات الرياض",
+          "nameEn": "Riyadh Zoo",
+          "query": "Riyadh Zoo",
+          "reason": "رجعت مع موسم الرياض من 19 نوفمبر لين 2 يناير: مئات الحيوانات وعروض يومية، والدوام من 9 الصبح لين 5 العصر.",
+          "tags": ["عائلي", "موسم الرياض"],
+          "since": "2026-11-19",
+          "hours": "يومياً 9 ص – 5 م",
+          "wikidata": "Q106771209",
+          "source": { "name": "سبق", "url": "https://sabq.org/article/MXo3hgL" }
+        },
+        {
+          "id": "ruh-boulevard-world-26",
+          "kind": "place",
+          "cat": "attraction",
+          "name": "بوليفارد وورلد",
+          "nameEn": "Boulevard World",
+          "district": "حطين",
+          "lat": 24.7795, "lng": 46.591, "approx": true,
+          "query": "Boulevard World Riyadh",
+          "reason": "انضافت لها هالموسم أربع مناطق جديدة: أوزبكستان وهولندا والبرتغال واليمن، فوق مناطق الدول المعتادة.",
+          "tags": ["عائلي", "موسم الرياض"],
+          "wikidata": "Q117149516",
+          "commons": "File:Boulevard World in Riyadh (2023).jpg",
+          "source": { "name": "Arab News", "url": "https://www.arabnews.pk/saudi-arabia/boulevard-world-expands-with-four-new-cultural-zones-3007492" }
+        },
+        {
+          "id": "ruh-the-groves-26",
+          "kind": "place",
+          "cat": "attraction",
+          "name": "ذا قروفز",
+          "nameEn": "The Groves",
+          "district": "الرفيعة",
+          "query": "The Groves Riyadh",
+          "reason": "تحتفل بسنتها الخامسة بمطاعم فيها عروض حية مثل العرس اليوناني وعرض حلويات «تشارلي تشونكا»، وفيها منطقة للكلاب.",
+          "tags": ["موسم الرياض"],
+          "source": { "name": "FACT", "url": "https://www.factmagazines.com/saudi-arabia/riyadh/things-to-do/the-groves-returns-to-riyadh-season" }
+        },
+        {
+          "id": "ruh-dirah-winter-26",
+          "kind": "place",
+          "cat": "attraction",
+          "name": "شتاء الديرة",
+          "nameEn": "Aldirah Winter",
+          "district": "الديرة",
+          "lat": 24.6308, "lng": 46.7127, "approx": true,
+          "query": "Deerah Riyadh",
+          "reason": "أسواق شعبية وحِرف وعروض فلكلورية في ساحتي المعيقلية والقيصرية بقلب الرياض القديمة — طلعة شتوية تراثية.",
+          "tags": ["عائلي", "تراث"],
+          "since": "2026-11-01",
+          "source": { "name": "Arab News", "url": "https://www.arabnews.pk/saudi-arabia/global-performances-saudi-traditions-take-center-stage-at-riyadh-season-3006736" }
+        },
+        {
+          "id": "ruh-tableto",
+          "kind": "place",
+          "cat": "restaurant",
+          "name": "تيبل تو",
+          "nameEn": "Table;to",
+          "district": "النخيل",
+          "venue": "شارع التخصصي",
+          "query": "Table;to restaurant Takhassusi Street An Nakheel Riyadh",
+          "reason": "مطبخ سعودي حديث على الجمر بنكهات مثل الليمون الحساوي، وأخذ قبعتين من غو ميو 2026، وشيفه فاز بتصفيات بوكوس دور السعودية.",
+          "tags": ["أكل سعودي"],
+          "hours": "يومياً 12 م – 1 ص",
+          "source": { "name": "FACT", "url": "https://www.factmagazines.com/saudi-arabia/tableto-is-putting-saudi-flavours-at-the-centre-of-riyadhs-dining-scene/" }
+        },
+        {
+          "id": "ruh-kutra-cafe",
+          "kind": "place",
+          "cat": "cafe",
+          "name": "كترا",
+          "nameEn": "Kutra",
+          "venue": "طريق عثمان بن عفان",
+          "query": "Kutra cafe Othman bin Affan Road Riyadh",
+          "reason": "محمصة أصلها من النماص بديكور عسيري على دورين، ومديح المراجعات راح للـV60 وتشيز كيك مدريد.",
+          "tags": ["قهوة مختصة"],
+          "source": { "name": "Arab News", "url": "https://www.arabnews.com/food-health/where-we-are-going-today-kutra-for-flavor-clear-v60s-madrid-cheesecake-and-asiri-vibes-3009748" }
+        },
+        {
+          "id": "ruh-jade-room",
+          "kind": "place",
+          "cat": "restaurant",
+          "name": "جيد روم",
+          "nameEn": "Jade Room",
+          "district": "الملقا",
+          "venue": "طريق الأمير تركي بن عبدالعزيز الأول",
+          "query": "Jade Room Al Malqa Riyadh",
+          "reason": "مطعم صيني عصري افتتح تجريبياً هالسنة، يناسب عشاء الشلة: دمبلنغ وسيباس بالثوم والفلفل وموكتيلات بالشاي.",
+          "tags": ["جديد"],
+          "source": { "name": "FACT", "url": "https://www.factmagazines.com/saudi-arabia/riyadh/food/jade-room-riyadh" }
+        },
+        {
+          "id": "ruh-tarab-evenings-2026-12-04",
+          "kind": "event",
+          "cat": "attraction",
+          "name": "أمسيات طرب",
+          "nameEn": "Tarab Evenings",
+          "venue": "ذا إنكليف",
+          "query": "The Enclave Riyadh",
+          "reason": "أمسية طرب عربي في ذا إنكليف، ومن أبرز خيارات ليلة الجمعة في الرياض هالأسبوع.",
+          "start": "2026-12-04",
+          "end": "2026-12-04",
+          "price": "من 375 ر.س",
+          "link": "https://riyadh.platinumlist.net/event-tickets/tarab-evenings",
+          "tags": ["موسيقى"],
+          "source": { "name": "FACT", "url": "https://www.factmagazines.com/saudi-arabia/riyadh/things-to-do/amazing-things-to-do-in-riyadh-this-month" }
+        },
+        {
+          "id": "ruh-ufc-2026-12-05",
+          "kind": "event",
+          "cat": "attraction",
+          "name": "UFC فايت نايت الرياض",
+          "nameEn": "UFC Fight Night Riyadh",
+          "district": "حطين",
+          "venue": "ذا فينيو",
+          "lat": 24.783, "lng": 46.594, "approx": true,
+          "query": "The Venue Riyadh Season",
+          "reason": "أديسانيا ضد شارا ماغوميدوف في النزال الرئيسي ضمن موسم الرياض. فيه مصادر تذكر مكان ثاني، فتأكد من تذكرتك.",
+          "start": "2026-12-05",
+          "end": "2026-12-05",
+          "time": "من 4 م",
+          "price": "من 100 ر.س",
+          "link": "https://webook.com/en/sa/ruh/sports-event/events/ufc-fight-night-rs27-tickets-377363",
+          "tags": ["رياضة", "موسم الرياض"],
+          "source": { "name": "FACT", "url": "https://www.factmagazines.com/saudi-arabia/riyadh/things-to-do/amazing-things-to-do-in-riyadh-this-month" }
+        },
+        {
+          "id": "ruh-book-fair-2026",
+          "kind": "event",
+          "cat": "culture",
+          "name": "معرض الرياض الدولي للكتاب",
+          "nameEn": "Riyadh International Book Fair",
+          "query": "Riyadh International Book Fair",
+          "reason": "يرجع معرض الكتاب عشرة أيام، وسوريا ضيفة الشرف هالسنة. الموقع ما تأكدنا منه، فشيّك قبل لا تروح.",
+          "start": "2026-12-10",
+          "end": "2026-12-19",
+          "tags": ["ثقافة", "كتب"],
+          "wikidata": "Q12244079",
+          "commons": "File:Riyadh International Book Fair (16).jpg",
+          "source": { "name": "الشرق", "url": "https://asharq.com/culture/196309/%D8%B9%D9%88%D8%AF%D8%A9-%D9%85%D8%B9%D8%B1%D8%B6-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%84%D9%84%D9%83%D8%AA%D8%A7%D8%A8-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026/" }
+        }
+      ]
+    },
+    "jeddah": {
+      "notices": [
+        {
+          "text": "مهرجان البحر الأحمر السينمائي ما راح يُقام في ديسمبر 2026 — تأجّل للربع الأخير من 2027.",
+          "source": { "name": "Ahram Online", "url": "https://english.ahram.org.eg/News/577322.aspx" }
+        },
+        {
+          "text": "سباق فورمولا إي في جدة (كان 18–19 ديسمبر) تأجّل إلى 16–17 أبريل.",
+          "source": { "name": "TimesLIVE", "url": "https://www.timeslive.co.za/motoring/2026-11-12-formula-e-delays-saudi-opener-amid-middle-east-conflict/" }
+        }
+      ],
+      "items": [
+        {
+          "id": "jed-cowboy-town-26",
+          "kind": "place",
+          "cat": "attraction",
+          "name": "كاوبوي تاون",
+          "nameEn": "Cowboy Town",
+          "district": "الزهراء",
+          "query": "Cowboy Town Jeddah",
+          "reason": "قرية غرب أمريكي موسمية رجعت جدة: عروض روديو ورماية وألعاب وشواء أمريكي، ومستمرة لين فبراير.",
+          "tags": ["عائلي", "موسمي"],
+          "source": { "name": "FACT", "url": "https://www.factmagazines.com/saudi-arabia/jeddah/cowboy-town-gallops-into-jeddah-with-bbq-rodeos-and-western-charm" }
+        },
+        {
+          "id": "jed-westfield",
+          "kind": "place",
+          "cat": "mall",
+          "name": "ويستفيلد جدة",
+          "nameEn": "Westfield Jeddah",
+          "query": "Westfield Jeddah",
+          "reason": "مول جديد في شمال جدة فتح مرحلته الأولى نهاية يوليو بأكثر من 300 محل، وباقي الافتتاحات جاية تباعاً.",
+          "tags": ["جديد"],
+          "since": "2026-07-30",
+          "source": { "name": "Malls.com", "url": "https://www.malls.com/malls/westfield-jeddah/" }
+        },
+        {
+          "id": "jed-siddharta-lounge",
+          "kind": "place",
+          "cat": "lounge",
+          "name": "سيدارتا لاونج",
+          "nameEn": "Siddharta Lounge",
+          "query": "Siddharta Lounge Jeddah",
+          "reason": "لاونج على السطح بإطلالة على المدينة وغناء عربي حي، والجلسات جنب المسبح تحلى مع برودة الجو.",
+          "tags": ["سهرة"],
+          "source": { "name": "Arab News", "url": "https://www.arabnews.com/food-health/where-we-are-going-today-siddharta-lounge-in-jeddah-3008203" }
+        },
+        {
+          "id": "jed-culture-square",
+          "kind": "place",
+          "cat": "cinema",
+          "name": "ساحة الثقافة",
+          "nameEn": "Culture Square",
+          "district": "البلد",
+          "lat": 21.486, "lng": 39.1855, "approx": true,
+          "query": "Culture Square Historic Jeddah",
+          "reason": "بدل مهرجان البحر الأحمر هالسنة، بدأت مؤسسته من نوفمبر برامج على مدار السنة في جدة التاريخية.",
+          "tags": ["ثقافة"],
+          "since": "2026-11-01",
+          "source": { "name": "Gulf News", "url": "https://gulfnews.com/entertainment/red-sea-film-festival-2026-in-december-postponed-due-to-logistical-demands-1.500682342" }
+        },
+        {
+          "id": "jed-waterfront",
+          "kind": "place",
+          "cat": "park",
+          "name": "الواجهة البحرية",
+          "nameEn": "Jeddah Waterfront",
+          "district": "الشاطئ",
+          "lat": 21.585, "lng": 39.108, "approx": true,
+          "query": "Jeddah Waterfront Park",
+          "reason": "ممشى على البحر ومسارات دراجات مع إطلالة على نافورة الملك فهد — جو ديسمبر يخليه أحلى طلعة مسائية.",
+          "tags": ["عائلي", "طلعة خارجية"],
+          "commons": "File:Jeddah Waterfront, Western Saudi Arabia (2026).jpg",
+          "source": { "name": "FACT", "url": "https://www.factmagazines.com/saudi-arabia/jeddah/best-parks-in-jeddah" }
+        },
+        {
+          "id": "jed-chalcos",
+          "kind": "place",
+          "cat": "restaurant",
+          "name": "شالكوس",
+          "nameEn": "Chalcos",
+          "district": "الزهراء",
+          "query": "Chalcos Mexican restaurant Al Zahra Jeddah",
+          "reason": "مكسيكي سريع تركّب طلبك بنفسك: تاكو وبوريتو وبيريا، والنكهات قريبة من ذوقنا، وعندهم عروض يوم الثلاثاء.",
+          "tags": ["أكل سريع"],
+          "source": { "name": "Arab News", "url": "https://www.arabnews.com/food-health/build-your-own-mexican-feast-at-chalcos-in-jeddah-3014368" }
+        },
+        {
+          "id": "jed-sugar-rhymes",
+          "kind": "place",
+          "cat": "cafe",
+          "name": "شوقر رايمز",
+          "nameEn": "Sugar Rhymes",
+          "district": "النعيم",
+          "query": "Sugar Rhymes cafe Al Naeem Jeddah",
+          "reason": "مخبز وكافيه بديكور كوخ الحكايات، مناسب للعوايل مع الأطفال، والفطور من 8 الصبح لين 3 العصر.",
+          "tags": ["عائلي", "فطور"],
+          "source": { "name": "Arab News", "url": "https://www.arabnews.com/food-health/where-we-are-going-today-sugar-rhymes-brings-fairytale-charm-to-jeddah-3007163" }
+        },
+        {
+          "id": "jed-butterd",
+          "kind": "place",
+          "cat": "restaurant",
+          "name": "بترد",
+          "nameEn": "Butter'd",
+          "district": "أبحر الشمالية",
+          "query": "Butter'd steak food truck Obhur Jeddah",
+          "reason": "فود ترك ستيك تختار فيه الصوص ودرجة الاستواء، يفتح عادةً 9 الليل، والبوكس من 35 إلى 48 ريال.",
+          "tags": ["فود ترك"],
+          "source": { "name": "Arab News", "url": "https://www.arabnews.com/food-health/where-we-are-going-today-butterd-serves-up-steaks-from-a-food-truck-in-jeddah-3008026" }
+        },
+        {
+          "id": "jed-aiku",
+          "kind": "place",
+          "cat": "restaurant",
+          "name": "أيكو",
+          "nameEn": "Aiku",
+          "district": "الزهراء",
+          "lat": 21.606, "lng": 39.14, "approx": true,
+          "query": "Aiku handroll bar Jeddah",
+          "reason": "أول بار متخصص في الهاند رول (سوشي ملفوف باليد) في السعودية، والجلسة على الكاونتر قدام الشيف.",
+          "tags": ["جديد"],
+          "source": { "name": "FACT", "url": "https://www.factmagazines.com/saudi-arabia/jeddah-saudi-arabia/food-jeddah-saudi-arabia/the-best-restaurants-in-jeddah-right-now" }
+        },
+        {
+          "id": "jed-carl-cox-2026-12-03",
+          "kind": "event",
+          "cat": "attraction",
+          "name": "كارل كوكس في جدة",
+          "nameEn": "Carl Cox — MDLBEAST",
+          "venue": "أونيكس أرينا",
+          "query": "ONYX Arena Jeddah",
+          "reason": "ليلة يقدّمها MDLBEAST مع أحد أشهر دي جيهات الهاوس والتكنو في العالم، من 9 الليل لين الفجر.",
+          "start": "2026-12-03",
+          "end": "2026-12-03",
+          "time": "من 9 م",
+          "price": "من 250 ر.س",
+          "age": "16+",
+          "link": "https://jeddah.platinumlist.net/event-tickets/110041/mdlbeast-presents-carl-cox",
+          "tags": ["موسيقى"],
+          "source": { "name": "FACT", "url": "https://www.factmagazines.com/saudi-arabia/jeddah/carl-cox-jeddah-december-2026" }
+        }
+      ]
+    }
+  }
+}
